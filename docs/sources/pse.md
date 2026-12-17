@@ -2,7 +2,7 @@
 
 ## Basic information
 Public API from PSE, no key needed. JSON, filter by day with business_date.
-- API: https://api.raporty.pse.pl/api/
+- API: https://api.raporty.pse.pl/
 - Old data (before 2024-06-14): https://www.pse.pl/raporty-historyczne
 
 ## Reports we use
